@@ -1,0 +1,28 @@
+{
+"Strategic & Market Alignment": ["Market Fit", "Scalability", "Competitive Advantage", "Innovation Potential", "Customer/User Value", "Customer Retention Impact", "Adaptability", "Business Continuity", "Time-to-Market", "Productivity", "Global Expansion Enabler", "Global Reach", "Vendor Product Roadmap / Future Vision", "Future Readiness"],
+"Revenue and Financial Impact": ["TCO (Total Cost of Ownership)", "ROI", "Revenue Enablement", "Profitability Impact", "Cost Optimization", "Cash Flow Impact", "Licensing Model"],
+"Risk, Security & Privacy": ["Security & Privacy", "Data Governance", "Cyber Resilience", "Risk Exposure", "Geopolitical Risk", "Geo-Sovereignty", "Ethical AI Practices", "Disaster Recovery Metrics", "Data Ownership & IP Rights", "Regulatory Compliance Coverage", "Granular Access Control", "Zero Trust Architecture Support"],
+"Vendor & Ecosystem Stability": ["Vendor Stability", "Ecosystem Partnerships", "Support & Community", "Procurement Flexibility", "Vendor Lock-In Exposure", "Vendor Profile / Ownership Model",  "Vendor Product Roadmap / Future Vision", "Proprietary Language Dependency"],
+"Sustainability, ESG & Change Management": ["Sustainability", "Ethical AI Practices", "Energy & Carbon Footprint of the Tool", "Brand Reputation Impact", "Business Continuity", "Change Management", "Cultural Fit", "Customer/User Value","Social Impact", "Support & Community"],
+"Integrations, Interoperability & Flexibility": ["Integration Capability", "Interoperability", "Number of Integrations", "Multi-Modal Support", "Customizability", "Collaboration Features"],
+"Operational Efficiency & Performance": ["Efficiency", "Speed / Latency", "Throughput", "Robustness", "Productivity", "Resilience Engineering", "Energy Efficiency", "Accuracy / Precision", "Automation", "MTTR / Recovery Metrics", "FTE Impact", "Monitoring & Observability"], 
+"Technical Fit & Architecture": ["Architecture", "Scalability", "Updates & Maintenance", "DevOps Enablement", "Legacy-in-Waiting Risk", "Proprietary Language Dependency"], 
+"Disaster Recovery & Business Continuity": ["Disaster Recovery Metrics", "SLA Uptime Guarantees"],
+"Maintainability, Extensibility & Customization": ["customization", "Version", "Updates & Maintenance"], 
+"Data Ownership & Portability": ["Data Ownership & IP Rights", "Data Portability", "Data Retention, Archival & Deletion Policies"],
+"Innovation Velocity & Future Readiness": ["Vendor Product Roadmap / Future Vision", "Innovation Potential", "Futuristic Readiness", "Version", "Updates & Maintenance", "AI-Native vs Retrofitted AI", "AI-Readiness of Data & Platform", "Built-in Experimentation Frameworks"],
+"AI/ML & Intelligent Capabilities": ["Is it AI-ready? (Clean, structured, secure, accessible data + model hosting capabilities", "Any AI/ML capabilities"], 
+"User Experience & Adoption": ["UI/UX", "Human-Centric Design", "Learning Curve", "Adaptability", "Collaboration Features", "Innovation Potential", "Version", "Primary Users", "Training & Documentation", "Gamification", "Accessibility"],
+"Cyber Risk Identification": ["Security & Privacy","Cyber Resilience", "Insider Threat & Anomaly Detection"],
+"Security Standards Compliance & Legal Requirements": ["Security Baseline Maturity", "Regulatory Compliance Coverage","Regular Security Audits & Penetration Testing"], 
+"Access Control Authentication & Identity": ["Security Baseline Maturity", "Granular Access Control", "IAM Integration"], 
+"Network Security Infrastructure Protection": ["Integration with firewalls, NDR, cloud security groups, and network access controls?"],
+"Data Governance Privacy Controls & Geo Sovereignty": ["Geo-Sovereignty", "Data Governance", "Data Portability", "Data Ownership & IP Rights", "Data Retention, Archival & Deletion Policies"], 
+"Geo Political & Supply Chain Security Risk": ["Geopolitical Risk", "Supply Chain Security Risk"],
+"Vendor Risk Stability & Roadmap": ["Vendor Product Roadmap / Future Vision", "Ecosystem Partnerships", "Regular Security Audits & Penetration Testing"],
+"Technical Risk": ["Integration Capability", "Interoperability", "Zero Trust Architecture Support"], 
+"Change Management Risk": ["Change Management", "Learning Curve", "Cultural Fit"],
+"Security Governance & Compliance Alignment": ["IAM Integration", "Granular Access Control", "Security Baseline Maturity", "Regulatory Compliance Coverage", "Data Retention, Archival & Deletion Policies", "Disaster Recovery Metrics"], 
+"Extensibility Customization & Future Readiness": ["Product Roadmap & Vision", "Customizability", "Automation",  "Updates & Maintenance","Version", "Innovation Potential", "Futuristic Readiness"]
+}
+

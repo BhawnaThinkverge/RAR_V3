@@ -1,0 +1,12 @@
+pandas
+streamlit
+python-dotenv
+langchain-openai
+langchain-core
+langchain-community
+langgraph
+python-docx
+openpyxl
+dspy
+faiss-cpu
+langchain
